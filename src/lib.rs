@@ -9,7 +9,6 @@ use pluggable_interrupt_os::vga_buffer::{
 use core::{
     cmp::min,
     iter::Iterator,
-    prelude::rust_2024::derive,
 };
 
 #[derive(Copy, Clone)]
